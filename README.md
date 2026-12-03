@@ -1,48 +1,20 @@
-# CodeLens
-Ai code analyzer
-CodeLens: AI Code Analyzer
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-Description:
-CodeLens is a web app built with the Gemini API that helps developers and students understand and debug code quickly. The user pastes or uploads code and gets three outputs: a flowchart of the program's logic, a bug report with severity levels and suggested fixes, and a plain-language explanation of each function. It turns unfamiliar or buggy code into something readable in seconds.
+# Run and deploy your AI Studio app
 
-Problem:
-Beginners struggle to follow other people's code and to spot bugs. Manual debugging and code review are slow, and most tools show errors without explaining them.
+This contains everything you need to run your app locally.
 
-Solution:
-Gemini analyzes the code through three structured prompts, run in parallel:
+View your app in AI Studio: https://ai.studio/apps/6340a75c-4892-49ec-9f47-cf77ed9c5751
 
-Flowchart: Gemini generates Mermaid code, which the app renders as a diagram.
-Bug report: a JSON list of bugs with line number, severity (Critical/High/Medium/Low), explanation, and fix code.
-Explanation: a JSON list of functions with purpose, inputs, output, and a plain-English description.
+## Run Locally
 
-Key features:
+**Prerequisites:**  Node.js
 
-Paste or upload code (Python, JavaScript, Java, C++)
-Auto-detect language
-Sample buggy code loader for demos
-Apply Fix button
-Beginner mode with simple language and analogies
-Downloadable Markdown report
 
-Why Gemini:
-
-Large context window handles whole files
-Reliable structured JSON output
-Strong code understanding
-Free tier in AI Studio makes it easy to build and deploy
-
-Tech stack: Gemini API, Google AI Studio (Build mode), Mermaid.js, HTML/CSS/JavaScript.
-
-Limitations:
-
-Very large codebases must be analyzed file by file
-AI can miss bugs or suggest wrong fixes, so output needs human review
-Flowcharts for complex code can get cluttered
-
-Future scope:
-
-GitHub repository analysis
-IDE extension (VS Code)
-Automatic test case generation
-Security vulnerability scanning
-Support for more languages
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

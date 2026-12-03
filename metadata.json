@@ -1,0 +1,6 @@
+{
+  "name": "CodeLens: AI Code Analyzer",
+  "description": "AI-powered code analyzer that generates Mermaid execution flowcharts, severity-sorted bug reports with one-click fixes, and plain-language function explanations using the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
